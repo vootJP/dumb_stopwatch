@@ -1,0 +1,14 @@
+[package]
+name = "dumb_stopwatch"
+version = "0.1.0"
+edition = "2021"
+license = "MIT AND CC-BY-SA-3.0"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
